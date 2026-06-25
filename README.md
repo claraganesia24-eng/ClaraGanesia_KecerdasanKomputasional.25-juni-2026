@@ -1,0 +1,1 @@
+# ClaraGanesia_KecerdasanKomputasional.25-juni-2026
