@@ -1,5 +1,6 @@
 # Implementasi Q-Learning pada FrozenLake
 ### Tugas Kecerdasan Komputasional — Week 12
+### Link full code: https://colab.research.google.com/drive/1bmh0d8T7wVD3H1iQTAwutF2tjKTZBnqX#scrollTo=GKZxgmitU7Rh
 ### Nama: Clara Ganesia_202412020_Teknik Informatika
 
 ---
